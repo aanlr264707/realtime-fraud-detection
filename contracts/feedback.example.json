@@ -1,0 +1,10 @@
+{
+  "type": "fraud_confirmed",
+  "card_id": "c00042",
+  "transaction_id": "t00123456",
+  "fraud_category": "counterfeit",
+  "fraud_at": 1769904000.0,
+  "reported_at": 1770080400.0,
+  "source": "analyst",
+  "analyst": "ana.r"
+}

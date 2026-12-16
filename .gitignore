@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+build/
+
+# Generated data (rebuilt deterministically by the simulator)
+fraud_engine/data/
+
+# Node
+node_modules/
+alerts-api/dist/
+
+# Local files
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Dashboard
+dashboard/dist/

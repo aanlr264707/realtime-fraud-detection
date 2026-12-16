@@ -1,0 +1,69 @@
+{
+  "operating_points": [
+    {
+      "alpha": 0.001,
+      "skimmers": 10,
+      "skimmers_found": 6,
+      "false_merchant_flags": 16,
+      "days_to_detect": [
+        7.7,
+        8.7,
+        8.9,
+        10.9,
+        11.4,
+        13.1
+      ],
+      "cards_reissued": 661,
+      "skimming_victims": 95,
+      "victims_reissued": 78,
+      "skimming_transactions": 327,
+      "skimming_transactions_prevented": 162,
+      "skimming_dollars": 46298.16,
+      "skimming_dollars_prevented": 23683.88,
+      "share_of_skimming_dollars_prevented": 0.512
+    },
+    {
+      "alpha": 0.0001,
+      "skimmers": 10,
+      "skimmers_found": 6,
+      "false_merchant_flags": 2,
+      "days_to_detect": [
+        8.9,
+        9.2,
+        9.7,
+        12.8,
+        13.3,
+        14.1
+      ],
+      "cards_reissued": 439,
+      "skimming_victims": 95,
+      "victims_reissued": 77,
+      "skimming_transactions": 327,
+      "skimming_transactions_prevented": 84,
+      "skimming_dollars": 46298.16,
+      "skimming_dollars_prevented": 12913.67,
+      "share_of_skimming_dollars_prevented": 0.279
+    },
+    {
+      "alpha": 1e-05,
+      "skimmers": 10,
+      "skimmers_found": 5,
+      "false_merchant_flags": 0,
+      "days_to_detect": [
+        9.4,
+        9.8,
+        13.1,
+        15.1,
+        15.7
+      ],
+      "cards_reissued": 319,
+      "skimming_victims": 95,
+      "victims_reissued": 59,
+      "skimming_transactions": 327,
+      "skimming_transactions_prevented": 36,
+      "skimming_dollars": 46298.16,
+      "skimming_dollars_prevented": 5537.34,
+      "share_of_skimming_dollars_prevented": 0.12
+    }
+  ]
+}

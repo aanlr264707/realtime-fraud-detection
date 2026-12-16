@@ -1,0 +1,150 @@
+{
+  "model_version": "fraudnet-20261214-1439",
+  "data": {
+    "transactions": 536786,
+    "fraud_rate": 0.00354,
+    "train": 358010,
+    "validation": 89458,
+    "test": 89318
+  },
+  "threshold": 0.799235,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.09804,
+      "val_pr_auc": 0.7306
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.06501,
+      "val_pr_auc": 0.7897
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.05846,
+      "val_pr_auc": 0.8032
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.05436,
+      "val_pr_auc": 0.815
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0535,
+      "val_pr_auc": 0.8162
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.05038,
+      "val_pr_auc": 0.8267
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.05124,
+      "val_pr_auc": 0.8258
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.04853,
+      "val_pr_auc": 0.8276
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.04828,
+      "val_pr_auc": 0.8288
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.04852,
+      "val_pr_auc": 0.8238
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.04699,
+      "val_pr_auc": 0.8298
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.04646,
+      "val_pr_auc": 0.8257
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.04599,
+      "val_pr_auc": 0.821
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.04549,
+      "val_pr_auc": 0.8279
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.04526,
+      "val_pr_auc": 0.8278
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.04465,
+      "val_pr_auc": 0.8289
+    }
+  ],
+  "test": {
+    "fraudnet": {
+      "transactions": 89318,
+      "fraud": 312,
+      "pr_auc": 0.851,
+      "roc_auc": 0.9845,
+      "precision": 0.932,
+      "recall": 0.795,
+      "f1": 0.858,
+      "alert_rate": 0.003,
+      "fraud_dollars_caught": 0.905,
+      "recall_by_scenario": {
+        "account_takeover": 0.931,
+        "card_testing": 1.0,
+        "cloned_card": 0.542,
+        "local_skimming": 0.0,
+        "stolen_card_spree": 0.923
+      }
+    },
+    "logistic_regression": {
+      "transactions": 89318,
+      "fraud": 312,
+      "pr_auc": 0.524,
+      "roc_auc": 0.9622,
+      "precision": 0.637,
+      "recall": 0.433,
+      "f1": 0.515,
+      "alert_rate": 0.0024,
+      "fraud_dollars_caught": 0.468,
+      "recall_by_scenario": {
+        "account_takeover": 0.414,
+        "card_testing": 0.777,
+        "cloned_card": 0.208,
+        "local_skimming": 0.0,
+        "stolen_card_spree": 0.298
+      }
+    },
+    "rules_engine": {
+      "transactions": 89318,
+      "fraud": 312,
+      "pr_auc": null,
+      "roc_auc": null,
+      "precision": 0.051,
+      "recall": 0.859,
+      "f1": 0.097,
+      "alert_rate": 0.0586,
+      "fraud_dollars_caught": 0.957,
+      "recall_by_scenario": {
+        "account_takeover": 1.0,
+        "card_testing": 1.0,
+        "cloned_card": 0.917,
+        "local_skimming": 0.023,
+        "stolen_card_spree": 1.0
+      }
+    }
+  },
+  "seconds": 59.9
+}

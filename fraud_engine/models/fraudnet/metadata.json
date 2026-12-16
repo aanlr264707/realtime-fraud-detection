@@ -1,0 +1,100 @@
+{
+  "version": "fraudnet-20261214-1439",
+  "engine_version": "0.1.0",
+  "trained_at": "2026-12-14T14:39:14+00:00",
+  "threshold": 0.799235,
+  "numeric_features": [
+    "log_amount",
+    "amount_zscore",
+    "hour_sin",
+    "hour_cos",
+    "is_online",
+    "txn_count_1h",
+    "txn_count_24h",
+    "log_amount_sum_24h",
+    "small_txn_count_1h",
+    "log_seconds_since_last",
+    "log_distance_from_home_km",
+    "log_speed_from_last_kmh",
+    "is_new_merchant",
+    "is_new_category",
+    "log_card_history"
+  ],
+  "category_feature": "merchant_category",
+  "category_vocab": [
+    "<unk>",
+    "grocery",
+    "gas",
+    "restaurant",
+    "online_retail",
+    "electronics",
+    "travel",
+    "entertainment",
+    "pharmacy",
+    "jewelry",
+    "gift_cards"
+  ],
+  "feature_mean": [
+    4.025271,
+    0.018018,
+    -0.246614,
+    -0.417169,
+    0.202478,
+    0.220522,
+    2.648091,
+    4.312873,
+    0.002941,
+    9.734131,
+    2.406571,
+    1.577348,
+    0.561738,
+    0.113751,
+    3.547627
+  ],
+  "test_metrics": {
+    "transactions": 89318,
+    "fraud": 312,
+    "pr_auc": 0.851,
+    "roc_auc": 0.9845,
+    "precision": 0.932,
+    "recall": 0.795,
+    "f1": 0.858,
+    "alert_rate": 0.003,
+    "fraud_dollars_caught": 0.905,
+    "recall_by_scenario": {
+      "account_takeover": 0.931,
+      "card_testing": 1.0,
+      "cloned_card": 0.542,
+      "local_skimming": 0.0,
+      "stolen_card_spree": 0.923
+    }
+  },
+  "train_config": {
+    "epochs": 30,
+    "batch_size": 512,
+    "learning_rate": 0.002,
+    "weight_decay": 1e-05,
+    "patience": 5,
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.1,
+    "seed": 0
+  },
+  "simulation": {
+    "n_cards": 5000,
+    "days": 60,
+    "seed": 7
+  },
+  "architecture": {
+    "n_numeric": 15,
+    "n_categories": 11,
+    "embedding_dim": 4,
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.1
+  }
+}

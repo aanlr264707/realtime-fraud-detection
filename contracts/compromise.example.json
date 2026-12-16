@@ -1,0 +1,37 @@
+{
+  "merchant_id": "m00412",
+  "latitude": 39.95,
+  "longitude": -75.17,
+  "window_start": 1768132800.0,
+  "window_end": 1768737600.0,
+  "detected_at": 1768953600.0,
+  "victims": [
+    "c00",
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05"
+  ],
+  "local_victims": 6,
+  "merchant_customers": 12,
+  "local_customers": 60,
+  "p_value": 6.400000000000002e-05,
+  "exposed_cards": [
+    "c00",
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11"
+  ],
+  "_id": "m00412",
+  "exposed_count": 12,
+  "status": "open"
+}
